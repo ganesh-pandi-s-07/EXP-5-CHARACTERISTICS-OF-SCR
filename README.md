@@ -1,4 +1,4 @@
-# EXP-5-CHARACTERISTICS-OF-SCR
+<img width="1103" height="250" alt="image" src="https://github.com/user-attachments/assets/481c7e37-826e-48ab-bfac-c254c2230b66" /># EXP-5-CHARACTERISTICS-OF-SCR
 1. AIM
 To study and plot the V-I characteristics of a Silicon Controlled Rectifier (SCR), and to determine its forward breakover voltage and holding current.
 2. APPARATUS REQUIRED
@@ -16,13 +16,15 @@ Once the SCR is turned ON, it remains in the ON state even after the gate curren
 The SCR V-I characteristic consists of forward blocking, forward conduction and reverse blocking regions. In the forward blocking region, only a small leakage current flows. After triggering, the SCR enters the forward conduction region, where the current increases substantially while the voltage across the device is low. In reverse bias, only a small reverse leakage current flows until breakdown.
 4. PIN DIAGRAM / SYMBOL
 SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
-5. CIRCUIT CONNECTION
+5. CIRCUIT CONNECTION<img width="1103" height="250" alt="image" src="https://github.com/user-attachments/assets/7004bf27-6196-4b0e-8f9f-d1675d95fcb6" />
+
 
 6. 
 The main anode-cathode circuit consists of the regulated DC supply, a 1 kΩ series resistor, an ammeter and the SCR. A voltmeter is connected across the SCR to measure VAK. A separate regulated supply is connected through a 1 kΩ resistor to the gate, with a gate ammeter to measure IG.
  
 Reference circuit diagram from the supplied lab record.
 6. CHARACTERISTIC CURVE
+<img width="994" height="269" alt="image" src="https://github.com/user-attachments/assets/df5c28e0-db11-4a17-b728-6d75c68452f1" />
 
 
 
